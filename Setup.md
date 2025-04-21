@@ -1,6 +1,4 @@
-# Setup
-
-## Installing dotfiles with Stow
+# Installing dotfiles with Stow
 
 I use [stow](https://www.gnu.org/software/stow/) to manage my dotfiles so that I can clone and set them up easily on a new machine. You can read [this blog](https://www.jakewiesler.com/blog/managing-dotfiles) if you want a guide on how to use it for dotfiles, but all you need to know to use it here is that it creates symlinks for you in the correct places pointing back to this repository.
 
@@ -32,7 +30,7 @@ Stow can also remove symlinks as well. You can do this with the same install scr
 ```
 which removes the symlinks corresponding to the directories in the same `$dirs` variable.
 
-## Installing oh-my-zsh plugins
+# Installing oh-my-zsh plugins
 
 I have an install script [here](https://github.com/LimaoC/dotfiles/blob/main/install-omz-plugins.sh) that installs oh-my-zsh plugins automatically to `$ZSH_CUSTOM/plugins`:
 ```
